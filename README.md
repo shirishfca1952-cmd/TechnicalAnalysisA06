@@ -1,0 +1,1 @@
+# TechnicalAnalysisA06
